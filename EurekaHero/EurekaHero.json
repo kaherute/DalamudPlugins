@@ -1,0 +1,19 @@
+{
+  "Author": "kaherute",
+  "Name": "优雷卡 · 叠豪杰",
+  "InternalName": "EurekaHero",
+  "AssemblyVersion": "0.5.14.0",
+  "RepoUrl": "https://github.com/kaherute/DalamudPlugins",
+  "IconUrl": "https://raw.githubusercontent.com/kaherute/DalamudPlugins/main/EurekaHero.png",
+  "Punchline": "/hjm 四坦自动选装、商人地图定位，按同步体力和下一跳伤害叠层或续时。",
+  "Description": "限丰水、涌火。打开面板时检查当前职业套装，合格进入叠层页，未达标时显示原因、推荐低装和商人地图。支持从普通背包和兵装库一键新建推荐低装，可手动指定高低装。显示豪杰的记忆状态及两项任务指令的剩余次数，开始前检查用量。模拟游戏中央提示，最多五行，可调大小和高度，输入 /hjm hint 预览。按实测血量检查是否可达 16 层，动态显示下一轮序号和预计剩余轮数。叠层和续层均先取消超越之力，达标后立即尝试取消文理双刃剑。若预计致死且取消失败，暗骑开无敌并退本，其他坦克仅在确认无敌覆盖后留本。优雷卡恢复药必备，可分别设置额外治疗和等待恢复冷却。支持分次日志和一键快速返回标题。",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "Tags": [
+    "Eureka",
+    "优雷卡"
+  ]
+}
