@@ -11,7 +11,7 @@ internal static class AboutGuide
         "如果日本是黑客的新手村，那么ff14一定是kj作者的新手村。\n"+
         "就像吉田做的游戏是给脚本玩的一样，\n"+
         "大学的课题、毕业论文都是给AI做的。\n"+
-        "叔叔说得没错，大学就应该提前找个女朋友享受人生啊.jpg";
+        "叔叔说的没错，大学就应该提前找个女朋友讴歌青春啊.jpg";
 
     // At 16 stacks the cap is floor(base HP * 26 / 10), one stack higher than the last gain.
     internal const int RenewReliable=(684*16*10+9)/26;
